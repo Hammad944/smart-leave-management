@@ -1,0 +1,197 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Salvay\\HRLeaves\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1B2E564E-F087-41B0-8256-1E3EFB104765}|HRLeaves.csproj|d:\\salvay\\hrleaves\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B2E564E-F087-41B0-8256-1E3EFB104765}|HRLeaves.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B2E564E-F087-41B0-8256-1E3EFB104765}|HRLeaves.csproj|d:\\salvay\\hrleaves\\hrleaves.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{1B2E564E-F087-41B0-8256-1E3EFB104765}|HRLeaves.csproj|solutionrelative:hrleaves.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B2E564E-F087-41B0-8256-1E3EFB104765}|HRLeaves.csproj|d:\\salvay\\hrleaves\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{1B2E564E-F087-41B0-8256-1E3EFB104765}|HRLeaves.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B2E564E-F087-41B0-8256-1E3EFB104765}|HRLeaves.csproj|d:\\salvay\\hrleaves\\controllers\\controllers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B2E564E-F087-41B0-8256-1E3EFB104765}|HRLeaves.csproj|solutionrelative:controllers\\controllers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B2E564E-F087-41B0-8256-1E3EFB104765}|HRLeaves.csproj|d:\\salvay\\hrleaves\\services\\otherempservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B2E564E-F087-41B0-8256-1E3EFB104765}|HRLeaves.csproj|solutionrelative:services\\otherempservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B2E564E-F087-41B0-8256-1E3EFB104765}|HRLeaves.csproj|d:\\salvay\\hrleaves\\services\\leaverequestservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B2E564E-F087-41B0-8256-1E3EFB104765}|HRLeaves.csproj|solutionrelative:services\\leaverequestservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B2E564E-F087-41B0-8256-1E3EFB104765}|HRLeaves.csproj|d:\\salvay\\hrleaves\\models\\entities.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B2E564E-F087-41B0-8256-1E3EFB104765}|HRLeaves.csproj|solutionrelative:models\\entities.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B2E564E-F087-41B0-8256-1E3EFB104765}|HRLeaves.csproj|d:\\salvay\\hrleaves\\services\\iservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B2E564E-F087-41B0-8256-1E3EFB104765}|HRLeaves.csproj|solutionrelative:services\\iservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B2E564E-F087-41B0-8256-1E3EFB104765}|HRLeaves.csproj|d:\\salvay\\hrleaves\\services\\leavetypeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B2E564E-F087-41B0-8256-1E3EFB104765}|HRLeaves.csproj|solutionrelative:services\\leavetypeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B2E564E-F087-41B0-8256-1E3EFB104765}|HRLeaves.csproj|d:\\salvay\\hrleaves\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B2E564E-F087-41B0-8256-1E3EFB104765}|HRLeaves.csproj|solutionrelative:data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B2E564E-F087-41B0-8256-1E3EFB104765}|HRLeaves.csproj|d:\\salvay\\hrleaves\\dtos\\dtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B2E564E-F087-41B0-8256-1E3EFB104765}|HRLeaves.csproj|solutionrelative:dtos\\dtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "LeaveRequestService.cs",
+              "DocumentMoniker": "D:\\Salvay\\HRLeaves\\Services\\LeaveRequestService.cs",
+              "RelativeDocumentMoniker": "Services\\LeaveRequestService.cs",
+              "ToolTip": "D:\\Salvay\\HRLeaves\\Services\\LeaveRequestService.cs",
+              "RelativeToolTip": "Services\\LeaveRequestService.cs",
+              "ViewState": "AgIAAMoAAAAAAAAAAAAkwOQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T12:14:44.783Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "LeaveTypeService.cs",
+              "DocumentMoniker": "D:\\Salvay\\HRLeaves\\Services\\LeaveTypeService.cs",
+              "RelativeDocumentMoniker": "Services\\LeaveTypeService.cs",
+              "ToolTip": "D:\\Salvay\\HRLeaves\\Services\\LeaveTypeService.cs",
+              "RelativeToolTip": "Services\\LeaveTypeService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T11:52:29.942Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IServices.cs",
+              "DocumentMoniker": "D:\\Salvay\\HRLeaves\\Services\\IServices.cs",
+              "RelativeDocumentMoniker": "Services\\IServices.cs",
+              "ToolTip": "D:\\Salvay\\HRLeaves\\Services\\IServices.cs",
+              "RelativeToolTip": "Services\\IServices.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAzwCYAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T11:48:53.156Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Salvay\\HRLeaves\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "D:\\Salvay\\HRLeaves\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-18T11:36:14.328Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Salvay\\HRLeaves\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\Salvay\\HRLeaves\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAkwC8AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T11:10:35.037Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "D:\\Salvay\\HRLeaves\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\AppDbContext.cs",
+              "ToolTip": "D:\\Salvay\\HRLeaves\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T11:24:54.583Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HRLeaves.csproj",
+              "DocumentMoniker": "D:\\Salvay\\HRLeaves\\HRLeaves.csproj",
+              "RelativeDocumentMoniker": "HRLeaves.csproj",
+              "ToolTip": "D:\\Salvay\\HRLeaves\\HRLeaves.csproj",
+              "RelativeToolTip": "HRLeaves.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-18T11:13:01.071Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "OtherEmpServices.cs",
+              "DocumentMoniker": "D:\\Salvay\\HRLeaves\\Services\\OtherEmpServices.cs",
+              "RelativeDocumentMoniker": "Services\\OtherEmpServices.cs",
+              "ToolTip": "D:\\Salvay\\HRLeaves\\Services\\OtherEmpServices.cs",
+              "RelativeToolTip": "Services\\OtherEmpServices.cs",
+              "ViewState": "AgIAAFwAAAAAAAAAAAAYwJIAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T12:48:41.379Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Controllers.cs",
+              "DocumentMoniker": "D:\\Salvay\\HRLeaves\\Controllers\\Controllers.cs",
+              "RelativeDocumentMoniker": "Controllers\\Controllers.cs",
+              "ToolTip": "D:\\Salvay\\HRLeaves\\Controllers\\Controllers.cs",
+              "RelativeToolTip": "Controllers\\Controllers.cs",
+              "ViewState": "AgIAALwAAAAAAAAAAAAQwNMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T13:07:53.001Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Dtos.cs",
+              "DocumentMoniker": "D:\\Salvay\\HRLeaves\\DTOs\\Dtos.cs",
+              "RelativeDocumentMoniker": "DTOs\\Dtos.cs",
+              "ToolTip": "D:\\Salvay\\HRLeaves\\DTOs\\Dtos.cs",
+              "RelativeToolTip": "DTOs\\Dtos.cs",
+              "ViewState": "AgIAAG8AAAAAAAAAAAAYwIcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T11:23:05.621Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Entities.cs",
+              "DocumentMoniker": "D:\\Salvay\\HRLeaves\\Models\\Entities.cs",
+              "RelativeDocumentMoniker": "Models\\Entities.cs",
+              "ToolTip": "D:\\Salvay\\HRLeaves\\Models\\Entities.cs",
+              "RelativeToolTip": "Models\\Entities.cs",
+              "ViewState": "AgIAAEIAAAAAAAAAAIAxwEoAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T11:18:29.619Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

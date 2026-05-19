@@ -1,0 +1,29 @@
+# =====================
+# ASP.NET Core
+# =====================
+HRLeaves-Backend/bin/
+HRLeaves-Backend/obj/
+HRLeaves-Backend/*.user
+HRLeaves-Backend/*.suo
+HRLeaves-Backend/appsettings.Development.json
+
+# =====================
+# Angular
+# =====================
+HRLeaves-Frontend/node_modules/
+HRLeaves-Frontend/dist/
+HRLeaves-Frontend/.angular/
+HRLeaves-Frontend/.cache/
+
+# =====================
+# OS / IDE
+# =====================
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# =====================
+# Logs
+# =====================
+*.log

@@ -1,0 +1,113 @@
+<div class="page">
+  <div class="page-header">
+    <h1>Employee Dashboard</h1>
+
+    <div class="header-actions">
+      <select
+        [(ngModel)]="selectedEmployeeId"
+        (ngModelChange)="loadDashboard()"
+        class="select"
+      >
+        @for (e of employees; track e.id) {
+          <option [value]="e.id">{{ e.name }}</option>
+        }
+      </select>
+
+      <button (click)="exportCsv()" class="btn btn-outline">
+        ⬇ Export CSV
+      </button>
+    </div>
+  </div>
+
+  @if (dashboard) {
+    <!-- Balance Cards -->
+    <div class="section-title">Leave Balances — {{ currentYear }}</div>
+
+    <div class="balance-grid">
+      @for (b of dashboard.balances; track b.leaveTypeId) {
+        <div class="balance-card">
+          <div class="balance-type">{{ b.leaveTypeName }}</div>
+
+          <div class="balance-numbers">
+            <span class="remaining">{{ b.remainingDays }}</span>
+            <span class="total">/ {{ b.totalDays }} days</span>
+          </div>
+
+          <div class="progress-bar">
+            <div
+              class="progress-fill"
+              [style.width.%]="getUsedPct(b)"
+              [ngClass]="getStatusClass(b)"
+            ></div>
+          </div>
+
+          <div class="balance-detail">
+            Used: {{ b.usedDays }} &nbsp;|&nbsp; Pending: {{ b.pendingDays }}
+          </div>
+        </div>
+      }
+    </div>
+
+    <!-- Recent Requests -->
+    <div class="section-title" style="margin-top:32px">
+      Recent Requests
+    </div>
+
+    <div class="card">
+      <div class="table-wrapper">
+        <table class="table">
+          <thead>
+            <tr>
+              <th>Leave Type</th>
+              <th>Start Date</th>
+              <th>End Date</th>
+              <th>Days</th>
+              <th>Status</th>
+              <th>Submitted</th>
+              <th>Action</th>
+            </tr>
+          </thead>
+
+          <tbody>
+            @for (r of dashboard.recentRequests; track r.id) {
+              <tr>
+                <td>{{ r.leaveTypeName }}</td>
+                <td>{{ r.startDate }}</td>
+                <td>{{ r.endDate }}</td>
+                <td>{{ r.daysRequested }}</td>
+                <td>
+                  <span class="badge" [ngClass]="r.status.toLowerCase()">
+                    {{ r.status }}
+                  </span>
+                </td>
+                <td>{{ r.createdAt }}</td>
+                <td>
+                  @if (r.status === 'Pending') {
+                    <button
+                      (click)="cancel(r)"
+                      class="btn btn-sm btn-danger"
+                    >
+                      Cancel
+                    </button>
+                  }
+                </td>
+              </tr>
+            }
+
+            @if (!dashboard.recentRequests.length) {
+              <tr>
+                <td colspan="7" style="text-align:center;color:#94a3b8">
+                  No requests found.
+                </td>
+              </tr>
+            }
+          </tbody>
+        </table>
+      </div>
+    </div>
+  }
+
+  @if (loading) {
+    <div class="loading">Loading dashboard…</div>
+  }
+</div>

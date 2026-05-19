@@ -1,0 +1,189 @@
+<div class="page">
+  <div class="page-header">
+    <h1>Leave Types Management</h1>
+    <button (click)="openCreate()" class="btn btn-primary">
+      + Add Leave Type
+    </button>
+  </div>
+
+  <!-- Form -->
+  @if (showForm) {
+    <div class="form-card">
+      <h3>{{ editing ? 'Edit' : 'New' }} Leave Type</h3>
+
+      <form [formGroup]="form" (ngSubmit)="save()">
+        <div class="form-row">
+          <div class="form-group">
+            <label>Name *</label>
+            <input
+              formControlName="name"
+              class="input"
+              placeholder="e.g. Annual Leave"
+            />
+
+            @if (isInvalid('name')) {
+              <span class="error">Required</span>
+            }
+          </div>
+
+          <div class="form-group">
+            <label>Default Days *</label>
+            <input
+              type="number"
+              formControlName="defaultDays"
+              class="input"
+              min="1"
+            />
+
+            @if (isInvalid('defaultDays')) {
+              <span class="error">Required (min 1)</span>
+            }
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label>Description</label>
+          <input
+            formControlName="description"
+            class="input"
+            placeholder="Brief description…"
+          />
+        </div>
+
+        <div class="form-row">
+          <div class="form-group toggle-group">
+            <label>Is Accrued?</label>
+
+            <label class="toggle">
+              <input
+                type="checkbox"
+                formControlName="isAccrued"
+                (change)="onAccruedChange()"
+              />
+              <span class="slider"></span>
+            </label>
+          </div>
+
+          @if (form.value.isAccrued) {
+            <div class="form-group">
+              <label>Accrual Rate (days/month)</label>
+              <input
+                type="number"
+                formControlName="accrualRatePerMonth"
+                class="input"
+                step="0.01"
+                min="0"
+              />
+            </div>
+          }
+
+          @if (editing) {
+            <div class="form-group toggle-group">
+              <label>Is Active?</label>
+
+              <label class="toggle">
+                <input type="checkbox" formControlName="isActive" />
+                <span class="slider"></span>
+              </label>
+            </div>
+          }
+        </div>
+
+        <div class="form-actions">
+          <button
+            type="button"
+            (click)="showForm = false"
+            class="btn btn-outline"
+          >
+            Cancel
+          </button>
+
+          <button
+            type="submit"
+            [disabled]="form.invalid"
+            class="btn btn-primary"
+          >
+            {{ editing ? 'Update' : 'Create' }}
+          </button>
+        </div>
+      </form>
+    </div>
+  }
+
+  <!-- Table -->
+  <div class="card">
+    <div class="table-wrapper">
+      <table class="table">
+        <thead>
+          <tr>
+            <th>Name</th>
+            <th>Default Days</th>
+            <th>Accrued</th>
+            <th>Accrual Rate</th>
+            <th>Status</th>
+            <th>Actions</th>
+          </tr>
+        </thead>
+
+        <tbody>
+          @for (lt of leaveTypes; track lt.id) {
+            <tr>
+              <td>
+                <strong>{{ lt.name }}</strong><br />
+                <span class="desc">{{ lt.description }}</span>
+              </td>
+
+              <td>{{ lt.defaultDays }} days</td>
+
+              <td>
+                <span
+                  class="badge"
+                  [class.yes]="lt.isAccrued"
+                  [class.no]="!lt.isAccrued"
+                >
+                  {{ lt.isAccrued ? 'Yes' : 'No' }}
+                </span>
+              </td>
+
+              <td>
+                {{ lt.isAccrued ? (lt.accrualRatePerMonth + ' /mo') : '—' }}
+              </td>
+
+              <td>
+                <span
+                  class="badge"
+                  [class.active]="lt.isActive"
+                  [class.inactive]="!lt.isActive"
+                >
+                  {{ lt.isActive ? 'Active' : 'Inactive' }}
+                </span>
+              </td>
+
+              <td>
+                <button (click)="openEdit(lt)" class="btn btn-sm btn-outline">
+                  Edit
+                </button>
+
+                <button
+                  (click)="delete(lt)"
+                  class="btn btn-sm btn-danger"
+                  style="margin-left:6px"
+                >
+                  Delete
+                </button>
+              </td>
+            </tr>
+          }
+
+          @if (!leaveTypes.length) {
+            <tr>
+              <td colspan="6" style="text-align:center;color:#94a3b8;padding:40px">
+                No leave types found.
+              </td>
+            </tr>
+          }
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>

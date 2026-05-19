@@ -1,0 +1,42 @@
+.page { padding: 32px; }
+    .page-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; }
+    h1 { font-size: 1.6rem; font-weight: 700; color: #1e293b; margin: 0; }
+    .count-badge { background: #fef3c7; color: #d97706; padding: 4px 12px; border-radius: 20px; font-weight: 700; }
+
+    .filter-bar { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 16px; }
+    .select { padding: 8px 12px; border: 1px solid #e2e8f0; border-radius: 8px; font-size: .9rem; background: #fff; }
+
+    .bulk-bar {
+      display: flex; align-items: center; gap: 12px; padding: 10px 16px;
+      background: #eff6ff; border-radius: 8px; margin-bottom: 12px; border: 1px solid #bfdbfe;
+      font-size: .9rem; color: #1d4ed8; font-weight: 600;
+    }
+
+    .card { background: #fff; border-radius: 12px; box-shadow: 0 1px 4px rgba(0,0,0,.08); border: 1px solid #e2e8f0; overflow: hidden; }
+    .table-wrapper { overflow-x: auto; }
+    .table { width: 100%; border-collapse: collapse; }
+    .table th { background: #f8fafc; padding: 12px 14px; text-align: left; font-size: .8rem; color: #64748b; font-weight: 700; text-transform: uppercase; }
+    .table td { padding: 11px 14px; border-top: 1px solid #f1f5f9; font-size: .88rem; color: #374151; vertical-align: middle; }
+    .sortable { cursor: pointer; user-select: none; }
+    .sortable:hover { background: #f1f5f9; }
+    .selected-row { background: #eff6ff !important; }
+    .reason-cell { max-width: 200px; }
+    .actions-cell { display: flex; gap: 6px; align-items: center; }
+    .muted { font-size: .8rem; color: #94a3b8; }
+
+    .reject-row td { background: #fff7ed; }
+    .reject-bar { display: flex; gap: 10px; align-items: center; padding: 6px 0; }
+    .input { padding: 8px 12px; border: 1px solid #e2e8f0; border-radius: 8px; font-size: .9rem; flex: 1; }
+
+    .badge { padding: 4px 10px; border-radius: 20px; font-size: .78rem; font-weight: 600; }
+    .badge.pending  { background: #fef3c7; color: #d97706; }
+    .badge.approved { background: #d1fae5; color: #065f46; }
+    .badge.rejected { background: #fee2e2; color: #991b1b; }
+    .badge.cancelled{ background: #f3f4f6; color: #6b7280; }
+
+    .btn { padding: 8px 16px; border-radius: 8px; border: none; cursor: pointer; font-size: .88rem; font-weight: 600; transition: all .2s; }
+    .btn-sm { padding: 5px 10px; font-size: .8rem; }
+    .btn-success { background: #22c55e; color: #fff; }
+    .btn-danger  { background: #ef4444; color: #fff; }
+    .btn-outline { background: #fff; border: 1px solid #e2e8f0; color: #374151; }
+    .btn-outline:hover { background: #f8fafc; }

@@ -1,0 +1,49 @@
+<div class="app-shell">
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <div class="logo">
+      <span class="logo-icon">🏢</span>
+      <span class="logo-text">HR Leaves</span>
+    </div>
+
+    <nav>
+      <a routerLink="/dashboard" routerLinkActive="active" class="nav-item">
+        <span>📊</span> Dashboard
+      </a>
+
+      <a routerLink="/apply" routerLinkActive="active" class="nav-item">
+        <span>✉️</span> Apply for Leave
+      </a>
+
+      <a routerLink="/approval" routerLinkActive="active" class="nav-item">
+        <span>✅</span> Leave Approvals
+      </a>
+
+      <a routerLink="/leave-types" routerLinkActive="active" class="nav-item">
+        <span>🗂️</span> Leave Types
+      </a>
+
+      <a routerLink="/settlements" routerLinkActive="active" class="nav-item">
+        <span>⚖️</span> Settlements
+      </a>
+    </nav>
+  </aside>
+
+  <!-- Main content -->
+  <main class="main-content">
+    <router-outlet></router-outlet>
+  </main>
+
+  <!-- Toast notifications -->
+  <div class="toast-container">
+    @for (toast of toastService.toasts; track toast.id) {
+      <div
+        class="toast"
+        [ngClass]="toast.type"
+        (click)="toastService.remove(toast.id)"
+      >
+        {{ toast.message }}
+      </div>
+    }
+  </div>
+</div>

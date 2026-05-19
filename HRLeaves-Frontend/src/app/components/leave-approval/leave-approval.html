@@ -1,0 +1,147 @@
+<div class="page">
+  <div class="page-header">
+    <h1>Leave Approvals</h1>
+    <div class="header-actions">
+      <span class="count-badge">{{ pending.length }} pending</span>
+    </div>
+  </div>
+
+  <!-- Filters -->
+  <div class="filter-bar">
+    <select [(ngModel)]="filter.status" (ngModelChange)="load()" class="select">
+      <option value="">All Statuses</option>
+      <option value="Pending">Pending</option>
+      <option value="Approved">Approved</option>
+      <option value="Rejected">Rejected</option>
+      <option value="Cancelled">Cancelled</option>
+    </select>
+
+    <select [(ngModel)]="filter.leaveTypeId" (ngModelChange)="load()" class="select">
+      <option value="">All Types</option>
+
+      @for (lt of leaveTypes; track lt.id) {
+        <option [value]="lt.id">{{ lt.name }}</option>
+      }
+    </select>
+
+    <input
+      type="date"
+      [(ngModel)]="filter.startDate"
+      (ngModelChange)="load()"
+      class="select"
+      placeholder="From"
+    />
+
+    <input
+      type="date"
+      [(ngModel)]="filter.endDate"
+      (ngModelChange)="load()"
+      class="select"
+      placeholder="To"
+    />
+
+    <button (click)="resetFilter()" class="btn btn-outline">Reset</button>
+  </div>
+
+  <!-- Bulk Actions -->
+  @if (selectedIds.length) {
+    <div class="bulk-bar">
+      <span>{{ selectedIds.length }} selected</span>
+      <button (click)="bulkAction(true)" class="btn btn-success">✅ Approve All</button>
+      <button (click)="bulkAction(false)" class="btn btn-danger">❌ Reject All</button>
+    </div>
+  }
+
+  <!-- Table -->
+  <div class="card">
+    <div class="table-wrapper">
+      <table class="table">
+        <thead>
+          <tr>
+            <th><input type="checkbox" (change)="toggleAll($event)" /></th>
+            <th (click)="sort('startdate')" class="sortable">
+              Start Date {{ sortIcon('startdate') }}
+            </th>
+            <th>Employee</th>
+            <th>Leave Type</th>
+            <th (click)="sort('days')" class="sortable">
+              Days {{ sortIcon('days') }}
+            </th>
+            <th>Reason</th>
+            <th (click)="sort('status')" class="sortable">
+              Status {{ sortIcon('status') }}
+            </th>
+            <th>Actions</th>
+          </tr>
+        </thead>
+
+        <tbody>
+          @for (r of requests; track r.id) {
+            <tr [class.selected-row]="selectedIds.includes(r.id)">
+              <td>
+                <input
+                  type="checkbox"
+                  [checked]="selectedIds.includes(r.id)"
+                  (change)="toggleSelect(r.id)"
+                />
+              </td>
+
+              <td>{{ r.startDate }} → {{ r.endDate }}</td>
+              <td>{{ r.employeeName }}</td>
+              <td>{{ r.leaveTypeName }}</td>
+              <td><strong>{{ r.daysRequested }}</strong></td>
+
+              <td class="reason-cell" [title]="r.reason">
+                {{ r.reason }}{{ r.reason.length > 40 ? '…' : '' }}
+              </td>
+
+              <td>
+                <span class="badge" [ngClass]="r.status.toLowerCase()">
+                  {{ r.status }}
+                </span>
+              </td>
+
+              <td class="actions-cell">
+                @if (r.status === 'Pending') {
+                  <button (click)="approve(r)" class="btn btn-sm btn-success">✓</button>
+                  <button (click)="showReject(r)" class="btn btn-sm btn-danger">✗</button>
+                } @else {
+                  <span class="muted">{{ r.approvedBy || '—' }}</span>
+                }
+              </td>
+            </tr>
+
+            <!-- Rejection comment row -->
+            @if (rejectingId === r.id) {
+              <tr class="reject-row">
+                <td colspan="8">
+                  <div class="reject-bar">
+                    <input
+                      [(ngModel)]="rejectionComment"
+                      placeholder="Rejection reason (optional)…"
+                      class="input"
+                    />
+                    <button (click)="confirmReject(r)" class="btn btn-sm btn-danger">
+                      Confirm Reject
+                    </button>
+                    <button (click)="rejectingId = null" class="btn btn-sm btn-outline">
+                      Cancel
+                    </button>
+                  </div>
+                </td>
+              </tr>
+            }
+          }
+
+          @if (!requests.length) {
+            <tr>
+              <td colspan="8" style="text-align:center;color:#94a3b8;padding:40px">
+                No requests found.
+              </td>
+            </tr>
+          }
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>

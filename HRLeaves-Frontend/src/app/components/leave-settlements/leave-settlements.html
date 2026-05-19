@@ -1,0 +1,162 @@
+<div class="page">
+  <div class="page-header">
+    <h1>Leave Settlements</h1>
+    <button (click)="showForm = !showForm" class="btn btn-primary">
+      + New Settlement
+    </button>
+  </div>
+
+  <div class="info-box">
+    ℹ️ Use settlements to manually adjust leave balances — e.g., reset unused vacation days annually, or grant extra leave.
+  </div>
+
+  <!-- Form -->
+  @if (showForm) {
+    <div class="form-card">
+      <h3>Create Settlement</h3>
+
+      <form [formGroup]="form" (ngSubmit)="save()">
+        <div class="form-row">
+          <div class="form-group">
+            <label>Employee *</label>
+
+            <select formControlName="employeeId" class="input">
+              <option value="">Select…</option>
+
+              @for (e of employees; track e.id) {
+                <option [value]="e.id">{{ e.name }}</option>
+              }
+            </select>
+
+            @if (isInvalid('employeeId')) {
+              <span class="error">Required</span>
+            }
+          </div>
+
+          <div class="form-group">
+            <label>Leave Type *</label>
+
+            <select formControlName="leaveTypeId" class="input">
+              <option value="">Select…</option>
+
+              @for (lt of leaveTypes; track lt.id) {
+                <option [value]="lt.id">{{ lt.name }}</option>
+              }
+            </select>
+
+            @if (isInvalid('leaveTypeId')) {
+              <span class="error">Required</span>
+            }
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label>Year *</label>
+            <input type="number" formControlName="year" class="input" [min]="2020" />
+
+            @if (isInvalid('year')) {
+              <span class="error">Required</span>
+            }
+          </div>
+
+          <div class="form-group">
+            <label>
+              Adjustment Days *
+              <span class="hint">(negative to deduct)</span>
+            </label>
+
+            <input
+              type="number"
+              formControlName="adjustmentDays"
+              class="input"
+              step="0.5"
+            />
+
+            @if (isInvalid('adjustmentDays')) {
+              <span class="error">Required</span>
+            }
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label>Note *</label>
+          <input
+            formControlName="note"
+            class="input"
+            placeholder="e.g. Annual reset — unused days added"
+          />
+
+          @if (isInvalid('note')) {
+            <span class="error">Required</span>
+          }
+        </div>
+
+        <div class="form-group">
+          <label>Settled By</label>
+          <input formControlName="settledBy" class="input" />
+        </div>
+
+        <div class="form-actions">
+          <button type="button" (click)="showForm = false" class="btn btn-outline">
+            Cancel
+          </button>
+
+          <button type="submit" [disabled]="form.invalid" class="btn btn-primary">
+            Save Settlement
+          </button>
+        </div>
+      </form>
+    </div>
+  }
+
+  <!-- Table -->
+  <div class="card">
+    <div class="table-wrapper">
+      <table class="table">
+        <thead>
+          <tr>
+            <th>Date</th>
+            <th>Employee</th>
+            <th>Leave Type</th>
+            <th>Year</th>
+            <th>Adjustment</th>
+            <th>Note</th>
+            <th>Settled By</th>
+          </tr>
+        </thead>
+
+        <tbody>
+          @for (s of settlements; track s.id) {
+            <tr>
+              <td>{{ s.settledAt }}</td>
+              <td>{{ s.employeeName }}</td>
+              <td>{{ s.leaveTypeName }}</td>
+              <td>{{ s.year }}</td>
+
+              <td>
+                <span
+                  [class.positive]="s.adjustmentDays > 0"
+                  [class.negative]="s.adjustmentDays < 0"
+                >
+                  {{ s.adjustmentDays > 0 ? '+' : '' }}{{ s.adjustmentDays }}
+                </span>
+              </td>
+
+              <td>{{ s.note }}</td>
+              <td>{{ s.settledBy }}</td>
+            </tr>
+          }
+
+          @if (!settlements.length) {
+            <tr>
+              <td colspan="7" style="text-align:center;color:#94a3b8;padding:40px">
+                No settlements recorded.
+              </td>
+            </tr>
+          }
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>

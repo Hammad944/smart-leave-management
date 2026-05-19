@@ -1,0 +1,31 @@
+.page { padding: 32px; }
+    .page-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px; }
+    h1 { font-size: 1.6rem; font-weight: 700; color: #1e293b; margin: 0; }
+    h3 { font-size: 1.1rem; font-weight: 700; margin: 0 0 20px; }
+    .hint { font-size: .75rem; color: #94a3b8; font-weight: 400; }
+
+    .info-box { background: #eff6ff; border: 1px solid #bfdbfe; border-radius: 8px; padding: 12px 16px; font-size: .9rem; color: #1d4ed8; margin-bottom: 20px; }
+
+    .form-card { background: #fff; border-radius: 12px; padding: 24px; margin-bottom: 24px; box-shadow: 0 1px 4px rgba(0,0,0,.08); border: 1px solid #e2e8f0; }
+    .form-group { display: flex; flex-direction: column; gap: 6px; margin-bottom: 16px; }
+    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    label { font-size: .85rem; font-weight: 600; color: #374151; }
+    .input { padding: 10px 14px; border: 1px solid #e2e8f0; border-radius: 8px; font-size: .95rem; }
+    .input:focus { outline: none; border-color: #3b82f6; }
+    .error { font-size: .8rem; color: #ef4444; }
+    .form-actions { display: flex; justify-content: flex-end; gap: 12px; margin-top: 8px; }
+
+    .card { background: #fff; border-radius: 12px; box-shadow: 0 1px 4px rgba(0,0,0,.08); border: 1px solid #e2e8f0; overflow: hidden; }
+    .table-wrapper { overflow-x: auto; }
+    .table { width: 100%; border-collapse: collapse; }
+    .table th { background: #f8fafc; padding: 12px 14px; text-align: left; font-size: .8rem; color: #64748b; font-weight: 700; text-transform: uppercase; }
+    .table td { padding: 12px 14px; border-top: 1px solid #f1f5f9; font-size: .88rem; color: #374151; }
+
+    .positive { color: #22c55e; font-weight: 700; }
+    .negative { color: #ef4444; font-weight: 700; }
+
+    .btn { padding: 8px 16px; border-radius: 8px; border: none; cursor: pointer; font-size: .88rem; font-weight: 600; transition: all .2s; }
+    .btn:disabled { opacity: .5; cursor: not-allowed; }
+    .btn-primary { background: #3b82f6; color: #fff; }
+    .btn-primary:hover:not(:disabled) { background: #2563eb; }
+    .btn-outline { background: #fff; border: 1px solid #e2e8f0; color: #374151; }

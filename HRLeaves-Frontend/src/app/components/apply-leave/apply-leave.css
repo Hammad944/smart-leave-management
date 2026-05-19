@@ -1,0 +1,41 @@
+.page { padding: 32px; max-width: 760px; }
+    .page-header { display: flex; align-items: center; gap: 16px; margin-bottom: 24px; }
+    h1 { font-size: 1.6rem; font-weight: 700; color: #1e293b; margin: 0; }
+    .draft-badge { font-size: .8rem; color: #3b82f6; background: #eff6ff; padding: 4px 10px; border-radius: 20px; }
+
+    .form-card { background: #fff; border-radius: 12px; padding: 28px; box-shadow: 0 1px 4px rgba(0,0,0,.08); border: 1px solid #e2e8f0; }
+    .form-group { display: flex; flex-direction: column; gap: 6px; margin-bottom: 20px; }
+    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    label { font-size: .85rem; font-weight: 600; color: #374151; }
+    .input {
+      padding: 10px 14px; border: 1px solid #e2e8f0; border-radius: 8px;
+      font-size: .95rem; color: #374151; transition: border .2s;
+    }
+    .input:focus { outline: none; border-color: #3b82f6; box-shadow: 0 0 0 3px rgba(59,130,246,.1); }
+    .textarea { resize: vertical; font-family: inherit; }
+    .error { font-size: .8rem; color: #ef4444; }
+
+    .balance-info {
+      background: #f0fdf4; border: 1px solid #bbf7d0; border-radius: 8px;
+      padding: 10px 14px; font-size: .9rem; color: #065f46; margin-bottom: 16px;
+      display: flex; align-items: center; gap: 8px;
+    }
+    .balance-info.low { background: #fff7ed; border-color: #fed7aa; color: #9a3412; }
+    .warn-text { color: #d97706; font-weight: 600; }
+
+    .days-badge {
+      background: #eff6ff; border: 1px solid #bfdbfe; border-radius: 8px;
+      padding: 10px 14px; font-size: .9rem; color: #1d4ed8; margin-bottom: 16px;
+    }
+    .error-box {
+      background: #fff1f2; border: 1px solid #fecdd3; border-radius: 8px;
+      padding: 10px 14px; font-size: .9rem; color: #9f1239; margin-bottom: 16px;
+    }
+
+    .form-actions { display: flex; justify-content: flex-end; gap: 12px; margin-top: 8px; }
+    .btn { padding: 10px 20px; border-radius: 8px; border: none; cursor: pointer; font-size: .95rem; font-weight: 600; transition: all .2s; }
+    .btn:disabled { opacity: .5; cursor: not-allowed; }
+    .btn-primary { background: #3b82f6; color: #fff; }
+    .btn-primary:hover:not(:disabled) { background: #2563eb; }
+    .btn-outline { background: #fff; border: 1px solid #e2e8f0; color: #374151; }
+    .btn-outline:hover { background: #f8fafc; }
